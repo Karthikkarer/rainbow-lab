@@ -15,3 +15,4 @@ HEAD
 Violet
 Indigo
 a4315647fe4f58788707668a69106c259ac3c23c
+Pink
